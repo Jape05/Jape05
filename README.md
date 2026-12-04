@@ -28,29 +28,29 @@ Combino la visión de negocio con el análisis de datos y Business Intelligence 
 ### Databases & SQL
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge" alt="SQL" height="40">
-  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery" height="40">
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge" alt="SQL" height="56">
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery" height="56">
 </p>
 
 ### Business Intelligence & Data Visualization
 
 <p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" height="40">
-  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&amp;logo=looker&amp;logoColor=white" alt="Looker Studio" height="40">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" height="56">
+  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&amp;logo=looker&amp;logoColor=white" alt="Looker Studio" height="56">
 </p>
 
 ### Data Analysis & ERP
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Microsoft Excel" height="40">
-  <img src="https://img.shields.io/badge/Google%20Sheets-0F9D58?style=for-the-badge&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" height="40">
-  <img src="https://img.shields.io/badge/SAP-0070C0?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP" height="40">
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Microsoft Excel" height="56">
+  <img src="https://img.shields.io/badge/Google%20Sheets-0F9D58?style=for-the-badge&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" height="56">
+  <img src="https://img.shields.io/badge/SAP-0070C0?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP" height="56">
 </p>
 
 ### Version Control
 
 <p>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="40">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="56">
 </p>
 
 ## 🎯 Competencias analíticas
