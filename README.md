@@ -1,56 +1,71 @@
-# ¡Hola! Soy Jesús Perdomo 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Data Analyst | Business Intelligence" width="100%">
+</p>
 
-**Análisis de Datos | Business Intelligence | Administración de Empresas**
-
-**Español** | [English](README_EN.md)
+<h1 align="center">¡Hola! Soy Jesús Perdomo 👋</h1>
+<p align="center"><b>Data Analyst | Business Intelligence | Administración de Empresas</b></p>
+<p align="center">Español | <a href="./README_EN.md">English</a></p>
 
 ## 👨‍💻 Sobre mí
 
-Licenciado en Administración, orientado al Análisis de Datos y la Inteligencia de Negocio, con 9 años de experiencia profesional en gestión comercial, compras, logística y operaciones empresariales.
+Soy Data Analyst y Licenciado en Administración, con más de 8 años de experiencia profesional en compañías internacionales de los sectores retail, industrial y financiero.
 
-Mi principal fortaleza es combinar el conocimiento práctico del negocio con las herramientas y metodologías del análisis de datos. Entender la realidad detrás de las cifras me permite abordar problemas empresariales desde una perspectiva analítica, estratégica y orientada a resultados.
-
-Mi objetivo es transformar datos en información de valor que facilite la toma de decisiones, la optimización de procesos y la identificación de oportunidades de mejora.
+Combino la visión de negocio con el análisis de datos y Business Intelligence para comprender problemas empresariales, identificar oportunidades de mejora y apoyar decisiones basadas en evidencia.
 
 ## 💼 Experiencia y visión de negocio
 
-| Área | Experiencia |
+| Área | Alcance profesional aproximado |
 | --- | --- |
-| Gestión comercial | Clientes, contratos y operaciones comerciales |
-| Compras y proveedores | Presupuestos, comparativas de precios y gestión de proveedores |
-| Logística e inventarios | Análisis de stock, mercancías, importación y exportación |
-| Gestión administrativa | Facturación, cobros y procesos operativos |
+| Renting tecnológico | Más de 900.000 € en operaciones anuales |
+| Operaciones comerciales industriales | Hasta 800.000 € anuales |
+| Inventarios | Más de 5.000 referencias (SKU) |
+| Gestión comercial | 150 partners y más de 600 clientes |
+| Compras y servicios | Más de 100 establecimientos comerciales |
+| Reporting | Informes comerciales y operativos para gerentes y directivos |
 
 ## 🛠️ Herramientas y tecnologías
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Google BigQuery](https://img.shields.io/badge/Google%20BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-A68108?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-0F9D58?style=flat-square&logo=googlesheets&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+### SQL & Cloud
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
+
+### Business Intelligence
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+
+### Data Analysis & ERP
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 🎯 Competencias analíticas
 
-- Exploración, validación y limpieza de datos.
-- Consultas SQL y transformación de datos.
-- Modelado y relaciones entre tablas.
-- Análisis de indicadores de negocio (KPIs).
-- Desarrollo de dashboards interactivos y reporting.
-- Visualización de datos y Data Storytelling.
-- Identificación de insights y recomendaciones de negocio.
+- Exploración, limpieza, validación y transformación de datos.
+- Consultas SQL, modelado y relaciones entre tablas.
+- Análisis de KPIs, reporting y dashboards interactivos.
+- Visualización de datos, Data Storytelling e insights de negocio.
 
 ## 📊 Proyectos destacados
 
+Desarrollo proyectos de análisis de datos de principio a fin, con documentación técnica y recomendaciones de negocio.
+
 ### CRM Sales Performance & Strategic Analysis
 
-Análisis integral de ventas de una empresa B2B ficticia, desde la exploración y preparación de datos hasta la visualización del rendimiento comercial, la conversión, las tendencias temporales y la concentración estratégica del negocio.
+Análisis de ventas de una empresa B2B ficticia, centrado en rendimiento comercial, conversión, tendencias temporales y concentración del negocio.
 
-| Oportunidades analizadas | Valor comercial ganado | Tasa de conversión de oportunidades cerradas | Dashboards |
+| Oportunidades | Valor ganado | Tasa de conversión de oportunidades cerradas | Dashboards |
 | ---: | ---: | ---: | ---: |
 | 8.800 | $10,01 M | 63,15 % | 4 |
 
-**Tecnologías:** SQL · Google BigQuery · Looker Studio
+**Tecnologías:** SQL · BigQuery · Looker Studio
 
 [Ver proyecto y documentación](https://github.com/Jape05/crm-sales-performance-analysis) · [Informe interactivo](https://datastudio.google.com/reporting/e0247e6f-8f07-4b9e-b640-5f2e8107d05e)
 
+<!-- Añadir nuevos proyectos finalizados aquí -->
+
 ## 🤝 Conectemos
 
-[LinkedIn](https://www.linkedin.com/in/japeanalyst/) · 📍 Valencia, España
+📍 Valencia, España · Abierto a oportunidades como Data Analyst o BI Analyst.
 
-Abierto a conectar y compartir ideas sobre análisis de datos, inteligencia de negocio y gestión empresarial.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/japeanalyst)
