@@ -25,19 +25,33 @@ I combine business knowledge with data analytics and business intelligence to un
 
 ## 🛠️ Tools & technologies
 
-### SQL & Cloud
-![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
+### Databases & SQL
 
-### Business Intelligence
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge" alt="SQL" height="40">
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery" height="40">
+</p>
+
+### Business Intelligence & Data Visualization
+
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" height="40">
+  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&amp;logo=looker&amp;logoColor=white" alt="Looker Studio" height="40">
+</p>
 
 ### Data Analysis & ERP
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Microsoft Excel" height="40">
+  <img src="https://img.shields.io/badge/Google%20Sheets-0F9D58?style=for-the-badge&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" height="40">
+  <img src="https://img.shields.io/badge/SAP-0070C0?style=for-the-badge&amp;logo=sap&amp;logoColor=white" alt="SAP" height="40">
+</p>
+
+### Version Control
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="40">
+</p>
 
 ## 🎯 Analytical skills
 
